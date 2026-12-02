@@ -508,9 +508,15 @@ html[data-theme] .object-tabs2 li a.active {
 }
 
 .dics-colorbar-ticks {
-  display: flex;
-  justify-content: space-between;
+  position: relative;
+  height: 1.3em;
   margin-top: 2px;
+}
+
+.dics-colorbar-ticks span {
+  position: absolute;
+  transform: translateX(-50%);
+  white-space: nowrap;
 }
 
 .dics-colorbar-title {
