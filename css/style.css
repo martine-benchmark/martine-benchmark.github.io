@@ -491,3 +491,29 @@ html[data-theme] .object-tabs2 li a.active {
   color: #ccc;
   border-color: #444;
 }
+
+/* Viridis colour scale under the qualitative comparator (0-4 mm, clipped at 4 mm, as in the paper) */
+.dics-colorbar {
+  max-width: 420px;
+  margin: 0.9rem auto 0;
+  font-size: 0.8rem;
+  color: #333;
+}
+
+.dics-colorbar-ramp {
+  height: 12px;
+  border-radius: 3px;
+  background: linear-gradient(to right, #440154 0%, #472d7b 12.5%, #3b528b 25%, #2c728e 37.5%, #21918c 50%,
+                              #28ae80 62.5%, #5ec962 75%, #addc30 87.5%, #fde725 100%);
+}
+
+.dics-colorbar-ticks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2px;
+}
+
+.dics-colorbar-title {
+  text-align: center;
+  margin-top: 1px;
+}
