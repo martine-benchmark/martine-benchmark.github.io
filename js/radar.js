@@ -103,6 +103,9 @@
       return {
         label: meta.label,
         data: scores[key],
+        // No area fill under the polygons (as in the article): lines and
+        // markers only. backgroundColor is kept for the legend/tooltip swatches.
+        fill: false,
         backgroundColor: st.hollow ? 'transparent' : meta.color + '26',
         borderColor: meta.color,
         borderWidth: 2,
